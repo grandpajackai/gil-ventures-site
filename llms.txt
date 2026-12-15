@@ -11,6 +11,7 @@ The public site is https://www.gil.marketing/. Founder: Brandon Gil (brandon@gil
 - [Solutions](https://www.gil.marketing/solutions/): Services overview
 - [Work](https://www.gil.marketing/work/): Selected work
 - [Contact](https://www.gil.marketing/contact/): Start a conversation
+- [Free audit](https://www.gil.marketing/free-audit/): Request a free audit + consultation
 - [Black Friday Launch Sprint](https://www.gil.marketing/bfcm/): Offer, email and SMS, sale page, and ad creative for BFCM
 - [Growth Marketing](https://www.gil.marketing/growth-marketing/)
 - [Creative & Brand Growth](https://www.gil.marketing/creative/)
